@@ -17,6 +17,17 @@
 const TO_EMAIL = 'petereluwade55@gmail.com';
 const FROM_EMAIL = 'Portfolio Contact Form <onboarding@resend.dev>'; // update once a custom domain is verified in Resend
 const MAX_TOTAL_ATTACHMENT_BYTES = 10 * 1024 * 1024; // 10MB combined, matches the form's own client-side check
+const MAX_ATTACHMENTS = 8;                // most files accepted in one message
+const MAX_FIELD_LENGTH = 5000;            // longest text value accepted per field
+const MAX_TEXT_FIELDS = 40;               // most text fields accepted in one message
+// Only these file types may be attached (no scripts, executables or archives).
+const ALLOWED_EXTENSIONS = ['jpg', 'jpeg', 'png', 'webp', 'gif', 'pdf', 'doc', 'docx', 'txt'];
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+// Remove line breaks and control characters so user text can never inject email headers.
+function cleanLine(value, maxLength) {
+    return String(value).replace(/[\r\n\t\u0000-\u001f]+/g, ' ').trim().slice(0, maxLength);
+}
 
 // Restrict which origins are allowed to call this Worker.
 // IMPORTANT: an Origin header from the browser NEVER includes a trailing
@@ -108,8 +119,19 @@ export default {
             return jsonResponse({ success: false, error: 'Method not allowed' }, 405, origin);
         }
 
+        // Only the portfolio site (or local dev) may submit. Requests with a missing
+        // or unknown Origin (scripts, bots calling the URL directly) are refused.
+        if (!ALLOWED_ORIGINS.includes(origin)) {
+            return jsonResponse({ success: false, error: 'Forbidden' }, 403, origin);
+        }
+
         try {
             const formData = await request.formData();
+
+            // Honeypot: real visitors never fill a hidden "website" field. Pretend success to bots.
+            if (String(formData.get('website') || '').trim() !== '') {
+                return jsonResponse({ success: true }, 200, origin);
+            }
 
             // --- Separate text fields from file fields ---
             const textFields = [];
@@ -119,6 +141,13 @@ export default {
             for (const [key, value] of formData.entries()) {
                 if (FILE_FIELD_NAMES.includes(key) && value instanceof File) {
                     if (value.size === 0) continue; // empty file input, skip
+                    const extension = String(value.name).split('.').pop().toLowerCase();
+                    if (!ALLOWED_EXTENSIONS.includes(extension)) {
+                        return jsonResponse({ success: false, error: 'That file type is not allowed. Use images, PDF, Word or text files.' }, 400, origin);
+                    }
+                    if (attachments.length >= MAX_ATTACHMENTS) {
+                        return jsonResponse({ success: false, error: 'Too many attachments.' }, 400, origin);
+                    }
                     totalAttachmentBytes += value.size;
                     if (totalAttachmentBytes > MAX_TOTAL_ATTACHMENT_BYTES) {
                         return jsonResponse(
@@ -133,7 +162,10 @@ export default {
                         content: arrayBufferToBase64(buffer),
                     });
                 } else if (!(value instanceof File)) {
-                    textFields.push([key, value]);
+                    if (textFields.length >= MAX_TEXT_FIELDS) {
+                        return jsonResponse({ success: false, error: 'Too many fields.' }, 400, origin);
+                    }
+                    textFields.push([cleanLine(key, 100), String(value).slice(0, MAX_FIELD_LENGTH)]);
                 }
             }
 
@@ -207,12 +239,16 @@ Generated automatically by Peter Lightspeed Portfolio Contact System
 </div>
 `;
 
-            const firstName = String(formData.get("firstName") || "");
-            const lastName = String(formData.get("lastName") || "");
+            const firstName = cleanLine(formData.get("firstName") || "", 60);
+            const lastName = cleanLine(formData.get("lastName") || "", 60);
             const fullName = `${firstName} ${lastName}`.trim();
 
-            const senderEmail = String(formData.get("email") || "");
-            const projectType = String(formData.get("projectType") || "General Inquiry");
+            const senderEmail = cleanLine(formData.get("email") || "", 200);
+            const projectType = cleanLine(formData.get("projectType") || "General Inquiry", 100);
+
+            if (!EMAIL_PATTERN.test(senderEmail)) {
+                return jsonResponse({ success: false, error: 'Please enter a valid email address.' }, 400, origin);
+            }
 
             const emailPayload = {
                 from: FROM_EMAIL,

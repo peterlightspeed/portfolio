@@ -1,1 +1,19 @@
- 
+# dependencies and build output
+node_modules/
+dist/
+
+# local tooling and secrets: never commit these
+.env
+.env.*
+.dev.vars
+.wrangler/
+worker/.wrangler/
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

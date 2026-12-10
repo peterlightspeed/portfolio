@@ -1,8 +1,8 @@
 {
   "name": "Peter Eluwade",
   "alternateName": "Peter Lightspeed",
-  "tagline": "Building AI SaaS Products with Python & Go",
-  "shortBio": "Computer Science student, backend developer, and founder of PLSTech. I build AI-powered SaaS products, backend systems, and developer tools using Python, Go, and modern web technologies, while documenting the journey through technical content, live coding sessions, and open-source projects.",
+  "tagline": "Building AI Products & Backend Systems with Python & FastAPI",
+  "shortBio": "Computer Science student, backend developer, and founder of PLSTech. I build AI-powered SaaS products, backend systems, and developer tools using Python, FastAPI, and modern web technologies, while documenting the journey through technical content, live coding sessions, and open-source projects.",
   "jobTitle": "Backend Developer & AI Engineer",
   "company": "PLSTech",
   "location": {
@@ -23,7 +23,7 @@
     "skillsAssessment": "documents/Skills_Assessment.pdf",
     "clientReferences": "documents/Client_References.pdf"
   },
-  "resumeSummary": "Computer Science student, backend developer, and founder of PLSTech. I build AI-powered SaaS products, backend systems, and developer tools using Python, Go, and modern web technologies, while documenting my learning journey through technical content, live coding sessions, and open-source projects. Long-term mission: building software that helps businesses automate work through practical AI.",
+  "resumeSummary": "Computer Science student, backend developer, and founder of PLSTech. I build AI-powered SaaS products, backend systems, and developer tools using Python, FastAPI, and modern web technologies, while documenting my learning journey through technical content, live coding sessions, and open-source projects. Long-term mission: building software that helps businesses automate work through practical AI.",
   "additionalInfo": {
     "typingSpeed": "65+ WPM",
     "languages": "English (native), Japanese (basic)",
@@ -257,7 +257,7 @@
     },
     {
       "icon": "bi-cpu-fill",
-      "value": "AI · Python · Go",
+      "value": "AI · Python · FastAPI",
       "label": "Backend Developer"
     },
     {

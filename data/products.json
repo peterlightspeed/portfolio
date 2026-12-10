@@ -2,14 +2,13 @@
   {
     "slug": "pls-nexus",
     "title": "PLS Nexus",
-    "badge": "Flagship Platform · Python / Go / FastAPI",
+    "badge": "Flagship Platform · Python / FastAPI",
     "icon": "bi-hexagon-fill",
     "shortDescription": "The flagship AI-powered SaaS platform for entrepreneurs and small businesses — being built module by module, starting with Talent Intelligence.",
     "longDescription": "Rather than one monolithic build, PLS Nexus is being developed as a series of modules, each with its own repository and its own focused scope. PLS Nexus Talent Intelligence is the first of these modules — an AI resume-analysis backend — with its entity design and auth pattern intended to become the reusable template for every module that follows: workflow automation, CRM, analytics, and business management.",
     "problem": "Small teams stitch together a dozen separate tools to run their operations — AI assistants, workflow automation, CRM, analytics, communication, and productivity tools all live in different apps.",
     "techStack": [
       "Python",
-      "Go",
       "FastAPI",
       "PostgreSQL",
       "Supabase",

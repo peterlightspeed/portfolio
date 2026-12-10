@@ -2,20 +2,17 @@
   {
     "id": "presales-eesolutions",
     "type": "work",
-    "title": "Presales Engineer / IT",
+    "title": "Presales Engineer Intern",
     "institution": "EESolutions Limited",
     "period": "Oct 2026 - Present",
-    "employmentType": "Full-time (Hybrid)",
+    "employmentType": "Internship (Hybrid)",
     "icon": "bi-shield-lock-fill",
     "color": "primary",
-    "description": "Presales Engineer / IT at EESolutions Limited. Supporting enterprise IT operations while developing expertise in cybersecurity solutions, technical support, infrastructure, networking, and customer-facing solution engineering.",
+    "description": "Presales Engineer Intern at EE Solutions Limited, a Lagos technology company working across AI, cybersecurity, cloud solutions and data management. Training on enterprise cybersecurity and data protection platforms, including Elastic, Commvault and Netskope, and attending implementation meetings to see how security solutions are deployed.",
     "responsibilities": [
-      "Support enterprise IT operations.",
-      "Assist with technical support and troubleshooting.",
-      "Learn and support cybersecurity solutions.",
-      "Participate in presales activities and customer engagements.",
-      "Work with senior engineers on solution design.",
-      "Assist with demonstrations and customer requirement gathering."
+      "Complete training on enterprise cybersecurity and data protection platforms (Elastic, Commvault, Netskope).",
+      "Attend implementation meetings to see how security solutions are deployed.",
+      "Earned Elastic partner accreditations and Commvault credentials (see Certifications)."
     ],
     "technologies": [
       "Enterprise IT",
@@ -26,15 +23,13 @@
       "Technical Documentation"
     ],
     "impact": [
-      "Currently onboarding and gaining real enterprise IT and cybersecurity experience while contributing to customer-focused technical solutions."
+      "Earned Elastic and Commvault partner accreditations within the first two months."
     ],
     "skillsGained": [
-      "Enterprise IT",
       "Presales Engineering",
       "Cybersecurity Fundamentals",
-      "Technical Communication",
-      "Customer Requirement Analysis",
-      "Solution Design"
+      "Data Protection",
+      "Technical Communication"
     ],
     "projectsCompleted": [],
     "links": [],
@@ -116,7 +111,7 @@
     "period": "Jul 2026 - Present",
     "icon": "bi-briefcase-fill",
     "color": "primary",
-    "description": "Founder and senior AI & web developer at PLSTech, self-employed, based in Nigeria. Building AI-powered SaaS products, backend systems, and developer tools with Python, Go, and FastAPI, and shipping free tools alongside client and open-source work.",
+    "description": "Founder and senior AI & web developer at PLSTech, self-employed, based in Nigeria. Building AI-powered SaaS products, backend systems, and developer tools with Python and FastAPI, and shipping free tools alongside client and open-source work.",
     "draft": false
   },
   {

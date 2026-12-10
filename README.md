@@ -17,7 +17,7 @@ npm run new:project -- "My New Project"
 ```
 Fill in the new (draft) entry in `data/projects.json`, set `"draft": false`, `npm run build`. That's it — its card, its own page, its sitemap entry, and its search-index entry all appear automatically.
 
-Full guide: **[CMS_GUIDE.md](CMS_GUIDE.md)** — start there. Field-by-field reference: **[CONTENT_GUIDE.md](CONTENT_GUIDE.md)**. Deployment details: **[DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md)**. What's migrated vs. still legacy: **[MIGRATION_STATUS.md](MIGRATION_STATUS.md)**.
+Full guide: **[CMS_GUIDE.md](docs/CMS_GUIDE.md)** — start there. Field-by-field reference: **[CONTENT_GUIDE.md](docs/CONTENT_GUIDE.md)**. Deployment details: **[DEPLOYMENT_GUIDE.md](docs/DEPLOYMENT_GUIDE.md)**. What's migrated vs. still legacy: **[MIGRATION_STATUS.md](docs/MIGRATION_STATUS.md)**.
 
 ## Architecture, in short
 
@@ -30,12 +30,12 @@ dist/        ← build output — this is what gets deployed, never hand-edit it
 _legacy/     ← pre-CMS pages not yet migrated onto templates (still functional)
 ```
 
-Deployment is automatic via GitHub Actions on every push to `main` (`.github/workflows/build.yml`) — see `DEPLOYMENT_GUIDE.md` for the one-time GitHub Pages source setting it requires.
+Deployment is automatic via GitHub Actions on every push to `main` (`.github/workflows/build.yml`) — see `docs/DEPLOYMENT_GUIDE.md` for the one-time GitHub Pages source setting it requires.
 
 ## Stack
 
-Build time only: Node.js, [Handlebars](https://handlebarsjs.com/) (templating), [marked](https://github.com/markedjs/marked) (Markdown). Runtime (what ships to visitors): plain HTML, Bootstrap 5, Bootstrap Icons, vanilla JS. No React/Vue/Next/Angular anywhere in this project, by design — see `CMS_GUIDE.md` for why that still allows "edit one file, everything updates."
+Build time only: Node.js, [Handlebars](https://handlebarsjs.com/) (templating), [marked](https://github.com/markedjs/marked) (Markdown). Runtime (what ships to visitors): plain HTML, Bootstrap 5, Bootstrap Icons, vanilla JS. No React/Vue/Next/Angular anywhere in this project, by design — see `docs/CMS_GUIDE.md` for why that still allows "edit one file, everything updates."
 
 ## Prior audits
 
-`README.legacy-audit.md`, `FINAL_AUDIT.md`, and `FINAL_RECOMMENDATIONS.md` are kept for history — they document the pre-CMS cleanup pass. `MIGRATION_STATUS.md` is the current, up-to-date status.
+`docs/README.legacy-audit.md`, `docs/FINAL_AUDIT.md`, and `docs/FINAL_RECOMMENDATIONS.md` are kept for history — they document the pre-CMS cleanup pass. `docs/MIGRATION_STATUS.md` is the current, up-to-date status.

@@ -33,8 +33,7 @@
     "startup-founder",
     "solutions-engineer",
     "it-engineer",
-    "cybersecurity",
-    "go-developer"
+    "cybersecurity"
   ],
   "defaultRole": "backend-engineer",
   "summaryTemplates": {
@@ -392,7 +391,6 @@
       ],
       "featuredSkills": [
         "Python",
-        "Go",
         "FastAPI",
         "PostgreSQL",
         "AI Integration"
@@ -441,7 +439,6 @@
       ],
       "featuredSkills": [
         "Python",
-        "Go",
         "FastAPI",
         "PostgreSQL",
         "AI Integration"
@@ -655,21 +652,6 @@
         "closingNote": "I'd enjoy talking through how I approach shipping and maintaining a product."
       },
       "draft": false
-    },
-    {
-      "slug": "go-developer",
-      "label": "Go Developer",
-      "roleTag": "Go Developer",
-      "audience": "PENDING — no Go project exists in the CMS yet.",
-      "summary": "PENDING — add a real Go project first.",
-      "featuredSkillGroups": [],
-      "featuredSkills": [],
-      "experienceOrder": [],
-      "projectSlugs": [],
-      "productSlugs": [],
-      "certificateSlugs": [],
-      "pendingNote": "Go is listed under core Backend skills in skills.json, but the old CV listed Go as 'currently learning' and no Go project is in projects.json/products.json. Add a real Go project (or move Go to 'learning'), then fill in this role and set draft to false.",
-      "draft": true
     }
   ],
   "audiences": [

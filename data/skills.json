@@ -6,7 +6,6 @@
       "note": "Technologies I can genuinely build projects with.",
       "items": [
         "Python",
-        "Go",
         "FastAPI",
         "Flask",
         "REST APIs",
@@ -76,7 +75,6 @@
   "learning": {
     "note": "Actively studying — not claiming production experience yet.",
     "items": [
-      "Django",
       "Next.js",
       "Docker",
       "Redis",
@@ -98,7 +96,6 @@
         "category": "Backend",
         "icon": "bi-hdd-stack",
         "items": [
-          "Django",
           "GraphQL",
           "Microservices",
           "System Design"
@@ -142,7 +139,7 @@
       }
     ]
   },
-  "softSkillsIntro": "Alongside backend development, Python, Go, and AI engineering, I bring strong time management, communication, problem solving, teamwork, creativity, and adaptability to every project and mentorship session.",
+  "softSkillsIntro": "Alongside backend development, Python, FastAPI, and AI engineering, I bring strong time management, communication, problem solving, teamwork, creativity, and adaptability to every project and mentorship session.",
   "tools": [
     {
       "name": "HTML5",

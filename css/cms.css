@@ -334,3 +334,8 @@
 @media (prefers-reduced-motion: reduce) {
     .splash-logo, .splash-spinner { animation: none; }
 }
+
+
+/* Certificate cards: keep logos and certificate pictures a sensible size */
+.cert-logo { max-height: 72px; max-width: 100%; width: auto; object-fit: contain; }
+.cert-thumb { max-height: 150px; max-width: 100%; width: auto; object-fit: contain; border: 1px solid rgba(0,0,0,.1); border-radius: 6px; }

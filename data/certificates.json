@@ -1,19 +1,372 @@
 [
   {
+    "slug": "elastic-partner-solutions-architect",
+    "title": "Elastic Accredited Partner Solutions Architect",
+    "issuer": "Elastic",
+    "date": "2026-10-26",
+    "dateLabel": "October 26, 2026",
+    "logo": "",
+    "description": "Elastic partner accreditation for solutions architecture.",
+    "skills": [
+      "Solutions Architecture",
+      "Elastic Stack",
+      "Presales"
+    ],
+    "credentialUrl": "",
+    "ctaLabel": "View Certificate",
+    "draft": false,
+    "image": "images/certificates/elastic-partner-solutions-architect.webp"
+  },
+  {
+    "slug": "elastic-sales-engineer-search",
+    "title": "Elastic Accredited Sales Engineer: Search",
+    "issuer": "Elastic",
+    "date": "2026-10-23",
+    "dateLabel": "October 23, 2026",
+    "logo": "",
+    "description": "Elastic partner accreditation for sales engineering on Search.",
+    "skills": [
+      "Elasticsearch",
+      "Search",
+      "Presales"
+    ],
+    "credentialUrl": "",
+    "ctaLabel": "View Certificate",
+    "draft": false,
+    "image": "images/certificates/elastic-sales-engineer-search.webp"
+  },
+  {
+    "slug": "elastic-sales-engineer-observability",
+    "title": "Elastic Accredited Sales Engineer: Observability",
+    "issuer": "Elastic",
+    "date": "2026-10-24",
+    "dateLabel": "October 24, 2026",
+    "logo": "",
+    "description": "Elastic partner accreditation for sales engineering on Observability.",
+    "skills": [
+      "Observability",
+      "Elastic Stack",
+      "Presales"
+    ],
+    "credentialUrl": "",
+    "ctaLabel": "View Certificate",
+    "draft": false,
+    "image": "images/certificates/elastic-sales-engineer-observability.webp"
+  },
+  {
+    "slug": "elastic-sales-engineer-security",
+    "title": "Elastic Accredited Sales Engineer: Security",
+    "issuer": "Elastic",
+    "date": "2026-10-24",
+    "dateLabel": "October 24, 2026",
+    "logo": "",
+    "description": "Elastic partner accreditation for sales engineering on Security.",
+    "skills": [
+      "Cybersecurity",
+      "Elastic Security",
+      "Presales"
+    ],
+    "credentialUrl": "",
+    "ctaLabel": "View Certificate",
+    "draft": false,
+    "image": "images/certificates/elastic-sales-engineer-security.webp"
+  },
+  {
+    "slug": "elastic-sales-specialist-search",
+    "title": "Elastic Accredited Sales Specialist: Search",
+    "issuer": "Elastic",
+    "date": "2026-10-22",
+    "dateLabel": "October 22, 2026",
+    "logo": "",
+    "description": "Elastic partner accreditation for sales on Search.",
+    "skills": [
+      "Elasticsearch",
+      "Search",
+      "Presales"
+    ],
+    "credentialUrl": "",
+    "ctaLabel": "View Certificate",
+    "draft": false,
+    "image": "images/certificates/elastic-sales-specialist-search.webp"
+  },
+  {
+    "slug": "elastic-sales-specialist-observability",
+    "title": "Elastic Accredited Sales Specialist: Observability",
+    "issuer": "Elastic",
+    "date": "2026-10-22",
+    "dateLabel": "October 22, 2026",
+    "logo": "",
+    "description": "Elastic partner accreditation for sales on Observability.",
+    "skills": [
+      "Observability",
+      "Elastic Stack",
+      "Presales"
+    ],
+    "credentialUrl": "",
+    "ctaLabel": "View Certificate",
+    "draft": false,
+    "image": "images/certificates/elastic-sales-specialist-observability.webp"
+  },
+  {
+    "slug": "elastic-sales-specialist-security",
+    "title": "Elastic Accredited Sales Specialist: Security",
+    "issuer": "Elastic",
+    "date": "2026-10-22",
+    "dateLabel": "October 22, 2026",
+    "logo": "",
+    "description": "Elastic partner accreditation for sales on Security.",
+    "skills": [
+      "Cybersecurity",
+      "Elastic Security",
+      "Presales"
+    ],
+    "credentialUrl": "",
+    "ctaLabel": "View Certificate",
+    "draft": false,
+    "image": "images/certificates/elastic-sales-specialist-security.webp"
+  },
+  {
+    "slug": "elastic-sales-specialist-genai",
+    "title": "Elastic Accredited Sales Specialist: GenAI",
+    "issuer": "Elastic",
+    "date": "2026-10-22",
+    "dateLabel": "October 22, 2026",
+    "logo": "",
+    "description": "Elastic partner accreditation for sales on GenAI.",
+    "skills": [
+      "Generative AI",
+      "Elastic Stack",
+      "Presales"
+    ],
+    "credentialUrl": "",
+    "ctaLabel": "View Certificate",
+    "draft": false,
+    "image": "images/certificates/elastic-sales-specialist-genai.webp"
+  },
+  {
+    "slug": "elastic-fundamentals-accredited",
+    "title": "Elastic Fundamentals Accredited",
+    "issuer": "Elastic",
+    "date": "2026-10-21",
+    "dateLabel": "October 21, 2026",
+    "logo": "",
+    "description": "Elastic partner accreditation covering the fundamentals of the Elastic platform.",
+    "skills": [
+      "Elasticsearch",
+      "Elastic Stack"
+    ],
+    "credentialUrl": "",
+    "ctaLabel": "View Certificate",
+    "draft": false,
+    "image": "images/certificates/elastic-fundamentals-accredited.webp"
+  },
+  {
+    "slug": "elastic-kibana-data-analysis",
+    "title": "Data Analysis with Kibana Self-Paced Learning Plan",
+    "issuer": "Elastic Training Program",
+    "date": "2026-11-21",
+    "dateLabel": "November 21, 2026 · Proof of completion (ID: LP3507)",
+    "logo": "",
+    "description": "Completed Elastic's self-paced learning plan on data analysis with Kibana.",
+    "skills": [
+      "Kibana",
+      "Data Analysis"
+    ],
+    "credentialUrl": "",
+    "ctaLabel": "View Certificate",
+    "draft": false,
+    "image": "images/certificates/elastic-kibana-data-analysis.webp"
+  },
+  {
+    "slug": "commvault-cyber-resilience-2026",
+    "title": "Commvault Cyber Resilience Course 2026",
+    "issuer": "Commvault",
+    "date": "2026-11-17",
+    "dateLabel": "November 17, 2026",
+    "logo": "",
+    "description": "Commvault course credential on cyber resilience.",
+    "skills": [
+      "Cyber Resilience",
+      "Data Protection"
+    ],
+    "credentialUrl": "https://www.credly.com/go/SIEZz1YW",
+    "ctaLabel": "Verify on Credly",
+    "draft": false,
+    "image": "images/certificates/commvault-cyber-resilience-2026.webp"
+  },
+  {
+    "slug": "commvault-cctsp26",
+    "title": "Commvault Cloud Technical Sales Professional - CCTSP26",
+    "issuer": "Commvault",
+    "date": "2026-11-13",
+    "dateLabel": "November 13, 2026",
+    "logo": "",
+    "description": "Commvault credential for technical sales of its cloud data protection portfolio.",
+    "skills": [
+      "Data Protection",
+      "Presales",
+      "Cloud Computing"
+    ],
+    "credentialUrl": "https://www.credly.com/go/a7FnAxdB",
+    "ctaLabel": "Verify on Credly",
+    "draft": false,
+    "image": "images/certificates/commvault-cctsp26.webp"
+  },
+  {
+    "slug": "commvault-ccsp26",
+    "title": "Commvault Cloud Sales Professional - CCSP26",
+    "issuer": "Commvault",
+    "date": "2026-10-07",
+    "dateLabel": "October 7, 2026",
+    "logo": "",
+    "description": "Commvault credential for sales of its cloud data protection portfolio.",
+    "skills": [
+      "Data Protection",
+      "Presales",
+      "Cloud Computing"
+    ],
+    "credentialUrl": "https://www.credly.com/go/U16sT1lk",
+    "ctaLabel": "Verify on Credly",
+    "draft": false,
+    "image": "images/certificates/commvault-ccsp26.webp"
+  },
+  {
+    "slug": "sogsolutions-python-django",
+    "title": "Python & Python Web Dev (Django)",
+    "issuer": "SOGsolutions",
+    "date": "2026-10",
+    "dateLabel": "October 2026 · Credential ID: sog-2026-010-DF5",
+    "logo": "",
+    "description": "Python and Python web development training.",
+    "skills": [
+      "Python",
+      "Django",
+      "OOP"
+    ],
+    "credentialUrl": "",
+    "ctaLabel": "View Certificate",
+    "draft": false
+  },
+  {
+    "slug": "techcrush-ai-bootcamp",
+    "title": "Artificial Intelligence - TechCrush AI Bootcamp Scholarship (Cohort 7)",
+    "issuer": "TechCrush, accredited by ACTD, USA",
+    "date": "2026-08",
+    "dateLabel": "August 2026 · Credential ID: TEC-CC361F99",
+    "logo": "",
+    "description": "Completed on scholarship with a score of 85.40%. AI team lead on the AgriGuard capstone project.",
+    "skills": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Team Leadership"
+    ],
+    "credentialUrl": "https://techcrush.pro/verify-certificates",
+    "ctaLabel": "Verify Certificate",
+    "draft": false
+  },
+  {
+    "slug": "ai-academy-africa-bootcamp",
+    "title": "Artificial Intelligence Bootcamp",
+    "issuer": "[AI] Academy Africa",
+    "date": "2025-09",
+    "dateLabel": "September 2025",
+    "logo": "images/logos/ai-logo.jpeg",
+    "description": "3-month intensive Artificial Intelligence bootcamp covering Machine Learning, data analysis and AI applications.",
+    "skills": [
+      "Machine Learning",
+      "Artificial Intelligence",
+      "Python"
+    ],
+    "credentialUrl": "",
+    "ctaLabel": "View Certificate",
+    "draft": false
+  },
+  {
+    "slug": "freecodecamp-rwd",
+    "title": "Legacy Responsive Web Design (V8)",
+    "issuer": "freeCodeCamp",
+    "date": "2025-02-22",
+    "dateLabel": "February 22, 2025",
+    "logo": "",
+    "description": "Completed freeCodeCamp's responsive web design certification: HTML5, Flexbox and CSS Grid (about 300 hours of work).",
+    "skills": [
+      "HTML",
+      "CSS",
+      "Responsive Web Design"
+    ],
+    "credentialUrl": "https://www.freecodecamp.org/certification/peterlightspeed/responsive-web-design",
+    "ctaLabel": "View Certificate",
+    "draft": false,
+    "image": "images/certificates/freecodecamp-cert.webp"
+  },
+  {
+    "slug": "trade-test-computer-craft",
+    "title": "Trade Test Class II & III (Computer Craft)",
+    "issuer": "Federal Ministry of Labour and Productivity",
+    "date": "2024-11-22",
+    "dateLabel": "November 22, 2024 · Certificate No: LA/1/142235",
+    "logo": "",
+    "description": "Passed the Class II and Class III standard Trade Tests in Computer Craft.",
+    "skills": [
+      "Computer Craft"
+    ],
+    "credentialUrl": "",
+    "ctaLabel": "View Certificate",
+    "draft": false,
+    "image": "images/certificates/trade-test-class-ii-iii.webp"
+  },
+  {
+    "slug": "camex-digital-services",
+    "title": "Digital Services Internship Certificate",
+    "issuer": "Camex Global Concept",
+    "date": "2025-06",
+    "dateLabel": "February – June 2025",
+    "logo": "",
+    "description": "Certificate of completion for a 5-month digital services internship program.",
+    "skills": [
+      "Photoshop",
+      "Document formatting",
+      "Front end development",
+      "Graphic Design"
+    ],
+    "credentialUrl": "",
+    "ctaLabel": "View Certificate",
+    "draft": false,
+    "image": "images/certificates/camex-cert.webp"
+  },
+  {
     "slug": "wave-soft-skills",
     "title": "Soft Skills Training Certificate",
     "issuer": "West Africa Vocational Education (WAVE)",
-    "date": "2024-07-29",
-    "dateLabel": "July 29, 2024",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwPA38bfpP90HMnemLGXtB4RmKfHO8VhoO0w&s",
-    "description": "Completed soft skills training focused on communication, emotional intelligence, problem-solving, and entrepreneurship management.",
+    "date": "2024-07",
+    "dateLabel": "July 2024",
+    "logo": "",
+    "description": "Soft skills training focused on communication, emotional intelligence, problem-solving, and entrepreneurship.",
     "skills": [
-      "entrepreneurship",
-      "problem-solving",
-      "emotional intelligence",
-      "entrepreneurship management"
+      "Communication",
+      "Emotional Intelligence",
+      "Problem Solving",
+      "Entrepreneurship"
     ],
     "credentialUrl": "https://acrobat.adobe.com/id/urn:aaid:sc:EU:fe4db523-f86e-4486-964a-17c73cbbf9e3",
+    "ctaLabel": "View Certificate",
+    "draft": false,
+    "image": "images/certificates/wave.webp"
+  },
+  {
+    "slug": "wapa-computer-studies",
+    "title": "Skill Analyst Certification (SAC) for Computer Studies",
+    "issuer": "WAPA",
+    "date": "2025-07",
+    "dateLabel": "July 2025",
+    "logo": "images/logos/wapa-logo.jpg",
+    "description": "",
+    "skills": [
+      "Graphics Design",
+      "Microsoft Office",
+      "PowerPoint"
+    ],
+    "credentialUrl": "",
     "ctaLabel": "View Certificate",
     "draft": false
   },
@@ -33,42 +386,7 @@
     ],
     "credentialUrl": "https://plsworldnews.com",
     "ctaLabel": "View Blog",
-    "draft": false
-  },
-  {
-    "slug": "freecodecamp-rwd",
-    "title": "FreeCodeCamp Certificate",
-    "issuer": "FreeCodeCamp",
-    "date": "",
-    "dateLabel": "",
-    "logo": "https://design-style-guide.freecodecamp.org/downloads/fcc_secondary_small.png",
-    "description": "Completed FreeCodeCamp's responsive web design certification, gaining hands-on experience building websites and layouts with HTML5, Flexbox, and CSS Grid.",
-    "skills": [
-      "HTML",
-      "CSS",
-      "Responsive Web Design"
-    ],
-    "credentialUrl": "https://www.freecodecamp.org/certification/peterlightspeed/responsive-web-design",
-    "ctaLabel": "View Certificate",
-    "draft": false
-  },
-  {
-    "slug": "camex-digital-services",
-    "title": "Digital Services Certificate",
-    "issuer": "Camex Global Concept",
-    "date": "2025-02",
-    "dateLabel": "February 2025 • No Expiration",
-    "logo": "https://i.imgur.com/1dEPgUh.jpeg",
-    "description": "Certified in digital skills including typing, basic graphic design, file conversion, and document formatting during hands-on training.",
-    "skills": [
-      "Photoshop",
-      "Document formatting",
-      "Front end development",
-      "Graphic Design"
-    ],
-    "credentialUrl": "https://i.imgur.com/3MUPR3u.png",
-    "ctaLabel": "View Certificate",
-    "draft": false
+    "draft": true
   },
   {
     "slug": "google-ai-performance-ads",
@@ -85,68 +403,6 @@
     ],
     "credentialUrl": "",
     "ctaLabel": "View Certificate",
-    "draft": false
-  },
-  {
-    "slug": "wapa-computer-studies",
-    "title": "WAPA",
-    "issuer": "WAPA",
-    "date": "2025-07",
-    "dateLabel": "July 2025 • No Expiration",
-    "logo": "images/logos/wapa-logo.jpg",
-    "description": "",
-    "skills": [
-      "Graphics Design",
-      "Microsoft Office",
-      "PowerPoint"
-    ],
-    "credentialUrl": "",
-    "ctaLabel": "View Certificate",
-    "draft": false
-  },
-  {
-    "slug": "ai-academy-africa-bootcamp",
-    "title": "Artificial Intelligence Bootcamp",
-    "issuer": "[AI] Academy Africa",
-    "date": "2025-11",
-    "dateLabel": "November 2025 • No Expiration",
-    "logo": "images/logos/ai-logo.jpeg",
-    "description": "",
-    "skills": [
-      "Machine Learning",
-      "Artificial Intelligence",
-      "Python"
-    ],
-    "credentialUrl": "",
-    "ctaLabel": "View Certificate",
-    "draft": false
-  },
-  {
-    "slug": "trade-test-grades",
-    "title": "Trade Test Grade III, II & I",
-    "issuer": "Federal Ministry of Labour & Productivity",
-    "date": "",
-    "dateLabel": "",
-    "logo": "",
-    "description": "",
-    "skills": [],
-    "credentialUrl": "",
-    "ctaLabel": "View Certificate",
-    "draft": false
-  },
-  {
-    "slug": "techcrush-ai-bootcamp",
-    "title": "Artificial Intelligence — TechCrush AI Bootcamp Scholarship (Cohort 7)",
-    "issuer": "TechCrush, accredited by ACTD, USA",
-    "date": "",
-    "dateLabel": "",
-    "logo": "",
-    "description": "Completed on scholarship. Score: 85.40%.",
-    "skills": [
-      "Artificial Intelligence"
-    ],
-    "credentialUrl": "",
-    "ctaLabel": "View Certificate",
-    "draft": false
+    "draft": true
   }
 ]
