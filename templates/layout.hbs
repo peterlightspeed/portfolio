@@ -4,7 +4,7 @@
 {{> head}}
 </head>
 <body>
-{{> splash-screen}}
+{{#if (eq page "home")}}{{> splash-screen}}{{/if}}
     <a href="#main-content" class="visually-hidden-focusable skip-link">Skip to main content</a>
 
 {{> nav}}

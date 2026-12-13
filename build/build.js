@@ -335,7 +335,7 @@ const careerConfigJson = JSON.stringify(careerConfig).replace(/</g, "\\u003c");
     { workType: "__products__", slug: "products-on-projects", label: "Products", icon: "bi-box-seam-fill", description: "Software people can actually use, not just engineering demos.", isProducts: true },
     { workType: "client", slug: "client-work", label: "Client Work", icon: "bi-briefcase-fill", description: "Real sites and platforms built for real clients." },
     { workType: "open-source", slug: "open-source", label: "Open Source", icon: "bi-code-square", description: "Public repositories — tools, tutorials, and code anyone can read or reuse." },
-    { workType: "labs", slug: "labs-projects", label: "Labs & Experiments", icon: "bi-flask-fill", description: "Smaller builds, design experiments, and practice pieces." },
+    { workType: "labs", slug: "labs-projects", label: "Labs & Experiments", icon: "bi-tools", description: "Smaller builds, design experiments, and practice pieces." },
   ];
   const groups = groupDefs
     .map((g, i) => ({

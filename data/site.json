@@ -2,7 +2,7 @@
   "name": "Peter Eluwade",
   "alternateName": "Peter Lightspeed",
   "tagline": "Building AI Products & Backend Systems with Python & FastAPI",
-  "shortBio": "Computer Science student, backend developer, and founder of PLSTech. I build AI-powered SaaS products, backend systems, and developer tools using Python, FastAPI, and modern web technologies, while documenting the journey through technical content, live coding sessions, and open-source projects.",
+  "shortBio": "Presales Engineer Intern at EE Solutions and Computer Science student. I build AI-powered products and backend systems with Python and FastAPI, and I share what I learn through code, content and open-source projects.",
   "jobTitle": "Backend Developer & AI Engineer",
   "company": "PLSTech",
   "location": {
@@ -119,9 +119,14 @@
       "match": "projects"
     },
     {
-      "label": "Products",
-      "href": "/products/",
-      "match": "products"
+      "label": "Services",
+      "href": "/services.html",
+      "match": "services"
+    },
+    {
+      "label": "Certifications",
+      "href": "/certifications.html",
+      "match": "certifications"
     },
     {
       "label": "About",
@@ -136,6 +141,24 @@
   ],
   "moreNav": [
     {
+      "label": "Products",
+      "href": "/products/",
+      "icon": "bi-box-seam-fill"
+    },
+    {
+      "label": "Resume",
+      "href": "/resume.html",
+      "icon": "bi-file-earmark-person-fill"
+    },
+    {
+      "label": "Download CV",
+      "href": "/cv.html",
+      "icon": "bi-file-earmark-pdf-fill"
+    },
+    {
+      "divider": true
+    },
+    {
       "label": "Timeline",
       "href": "/timeline.html",
       "icon": "bi-signpost-split-fill"
@@ -146,14 +169,9 @@
       "icon": "bi-lightning-charge-fill"
     },
     {
-      "label": "Community",
-      "href": "/community.html",
-      "icon": "bi-people-fill"
-    },
-    {
-      "label": "Labs",
-      "href": "/labs.html",
-      "icon": "bi-flask"
+      "label": "Testimonials",
+      "href": "/testimonials.html",
+      "icon": "bi-chat-quote-fill"
     },
     {
       "label": "Live Demos",
@@ -161,47 +179,14 @@
       "icon": "bi-play-circle-fill"
     },
     {
-      "label": "Sax Services",
-      "href": "/sax.html",
-      "icon": "bi-music-note-beamed"
+      "label": "Labs",
+      "href": "/labs.html",
+      "icon": "bi-tools"
     },
     {
-      "label": "Testimonials",
-      "href": "/testimonials.html",
-      "icon": "bi-chat-quote-fill"
-    },
-    {
-      "label": "Certifications",
-      "href": "/certifications.html",
-      "icon": "bi-award-fill"
-    },
-    {
-      "divider": true
-    },
-    {
-      "label": "Sponsor Me",
-      "href": "/sponsor.html",
-      "icon": "bi-heart-fill"
-    },
-    {
-      "label": "Resume",
-      "href": "/resume.html",
-      "icon": "bi-file-earmark-person-fill"
-    },
-    {
-      "label": "Resume by Role",
-      "href": "/resume/",
-      "icon": "bi-person-badge-fill"
-    },
-    {
-      "label": "Cover Letters",
-      "href": "/cover-letters/",
-      "icon": "bi-envelope-paper-fill"
-    },
-    {
-      "label": "Download CV",
-      "href": "/cv.html",
-      "icon": "bi-file-earmark-pdf-fill"
+      "label": "Community",
+      "href": "/community.html",
+      "icon": "bi-people-fill"
     }
   ],
   "footerServices": [
@@ -236,7 +221,7 @@
   ],
   "availability": {
     "status": "available",
-    "label": "Available for backend, AI & SaaS engineering work",
+    "label": "Open to freelance projects and collaborations",
     "responseTime": "I typically reply within 24 hours"
   },
   "metrics": [
@@ -252,18 +237,18 @@
     },
     {
       "icon": "bi-box-seam-fill",
-      "value": "6",
-      "label": "Production Products"
+      "value": "9",
+      "label": "Products & Tools"
+    },
+    {
+      "icon": "bi-award-fill",
+      "value": "25+",
+      "label": "Certifications"
     },
     {
       "icon": "bi-cpu-fill",
-      "value": "AI · Python · FastAPI",
-      "label": "Backend Developer"
-    },
-    {
-      "icon": "bi-git",
-      "value": "Open Source",
-      "label": "Developer"
+      "value": "Python · FastAPI · AI",
+      "label": "Core Stack"
     }
   ],
   "currentlyBuilding": [
@@ -315,7 +300,7 @@
     },
     {
       "id": "x",
-      "icon": "bi-twitter-x",
+      "icon": "bi-twitter",
       "title": "X (Twitter)",
       "description": "Build-in-public updates.",
       "ctaLabel": "Follow on X",

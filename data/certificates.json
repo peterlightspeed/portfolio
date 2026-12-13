@@ -1,5 +1,125 @@
 [
   {
+    "slug": "ee-cybersecurity-career-elevator",
+    "title": "Cybersecurity Career Elevator Training",
+    "issuer": "EE Solutions Limited",
+    "date": "2026-12-07",
+    "dateLabel": "November 2 – December 7, 2026 · Certificate ID: CCE-7F9A-26-X002",
+    "logo": "",
+    "description": "Completed the 6-week Cybersecurity Career Elevator Training at EE Solutions Limited.",
+    "skills": [
+      "Cybersecurity"
+    ],
+    "credentialUrl": "",
+    "ctaLabel": "View Certificate",
+    "image": "images/certificates/ee-solutions-cybersecurity-career-elevator.webp",
+    "draft": false
+  },
+  {
+    "slug": "elasticsearch-engineer-learning-plan",
+    "title": "Elasticsearch Engineer - Self-Paced Learning Plan",
+    "issuer": "Elastic Training Program",
+    "date": "2026-12-13",
+    "dateLabel": "December 13, 2026 · Proof of completion (ID: LP3758)",
+    "logo": "",
+    "description": "Completed Elastic's self-paced learning plan for Elasticsearch engineers.",
+    "skills": [
+      "Elasticsearch",
+      "Elastic Stack"
+    ],
+    "credentialUrl": "",
+    "ctaLabel": "View Certificate",
+    "image": "images/certificates/elasticsearch-engineer-learning-plan.webp",
+    "draft": false
+  },
+  {
+    "slug": "elastic-security-siem-learning-plan",
+    "title": "Elastic Security for SIEM - Self-Paced Learning Plan",
+    "issuer": "Elastic Training Program",
+    "date": "2026-12-11",
+    "dateLabel": "December 11, 2026 · Proof of completion (ID: LP3744)",
+    "logo": "",
+    "description": "Completed Elastic's self-paced learning plan on Elastic Security for SIEM.",
+    "skills": [
+      "Elastic Security",
+      "SIEM",
+      "Cybersecurity"
+    ],
+    "credentialUrl": "",
+    "ctaLabel": "View Certificate",
+    "image": "images/certificates/elastic-security-siem-learning-plan.webp",
+    "draft": false
+  },
+  {
+    "slug": "elastic-observability-engineer-learning-plan",
+    "title": "Elastic Observability Engineer - Self-Paced Learning Plan",
+    "issuer": "Elastic Training Program",
+    "date": "2026-12-02",
+    "dateLabel": "December 2, 2026 · Proof of completion (ID: LP3756)",
+    "logo": "",
+    "description": "Completed Elastic's self-paced learning plan for Observability engineers.",
+    "skills": [
+      "Observability",
+      "Elastic Stack"
+    ],
+    "credentialUrl": "",
+    "ctaLabel": "View Certificate",
+    "image": "images/certificates/elastic-observability-engineer-learning-plan.webp",
+    "draft": false
+  },
+  {
+    "slug": "commvault-cctsp26-learning-plan",
+    "title": "Commvault Cloud Technical Sales Professional - CCTSP26 Learning Plan (2 courses)",
+    "issuer": "Commvault Readiverse Academy",
+    "date": "2026-11",
+    "dateLabel": "Completed 2026 · No certificate issued",
+    "logo": "",
+    "description": "Completed on Commvault Readiverse Academy. No certificate is issued for this course, so the completion screenshot is shown.",
+    "skills": [
+      "Data Protection",
+      "Presales",
+      "Cloud Computing"
+    ],
+    "credentialUrl": "",
+    "ctaLabel": "View Completion Screenshot",
+    "image": "images/certificates/commvault-readiverse-completed-courses.webp",
+    "draft": false
+  },
+  {
+    "slug": "commvault-minimum-viability",
+    "title": "Achieving Minimum Viability with Commvault Solutions",
+    "issuer": "Commvault Readiverse Academy",
+    "date": "2026-11",
+    "dateLabel": "Completed 2026 · No certificate issued",
+    "logo": "",
+    "description": "Completed on Commvault Readiverse Academy. No certificate is issued for this course, so the completion screenshot is shown.",
+    "skills": [
+      "Data Protection",
+      "Cyber Resilience"
+    ],
+    "credentialUrl": "",
+    "ctaLabel": "View Completion Screenshot",
+    "image": "images/certificates/commvault-readiverse-completed-courses.webp",
+    "draft": false
+  },
+  {
+    "slug": "commvault-active-directory",
+    "title": "Active Directory - All you need to know",
+    "issuer": "Commvault Readiverse Academy",
+    "date": "2026-11",
+    "dateLabel": "Completed 2026 · No certificate issued",
+    "logo": "",
+    "description": "Completed on Commvault Readiverse Academy. No certificate is issued for this course, so the completion screenshot is shown.",
+    "skills": [
+      "Active Directory",
+      "Data Protection"
+    ],
+    "credentialUrl": "",
+    "ctaLabel": "View Completion Screenshot",
+    "image": "images/certificates/commvault-readiverse-completed-courses.webp",
+    "draft": false
+  },
+  {
     "slug": "elastic-partner-solutions-architect",
     "title": "Elastic Accredited Partner Solutions Architect",
     "issuer": "Elastic",
@@ -234,10 +354,10 @@
     "slug": "sogsolutions-python-django",
     "title": "Python & Python Web Dev (Django)",
     "issuer": "SOGsolutions",
-    "date": "2026-10",
-    "dateLabel": "October 2026 · Credential ID: sog-2026-010-DF5",
+    "date": "2026-10-15",
+    "dateLabel": "October 15, 2026 · Credential ID: sog-2026-010-DF5",
     "logo": "",
-    "description": "Python and Python web development training.",
+    "description": "Practical training in core Python, object-oriented programming and web development with the Django framework.",
     "skills": [
       "Python",
       "Django",
@@ -245,16 +365,17 @@
     ],
     "credentialUrl": "",
     "ctaLabel": "View Certificate",
-    "draft": false
+    "draft": false,
+    "image": "images/certificates/sogsolutions-python-django.webp"
   },
   {
     "slug": "techcrush-ai-bootcamp",
     "title": "Artificial Intelligence - TechCrush AI Bootcamp Scholarship (Cohort 7)",
     "issuer": "TechCrush, accredited by ACTD, USA",
-    "date": "2026-08",
-    "dateLabel": "August 2026 · Credential ID: TEC-CC361F99",
+    "date": "2026-08-31",
+    "dateLabel": "August 31, 2026 · Credential ID: TEC-CC361F99",
     "logo": "",
-    "description": "Completed on scholarship with a score of 85.40%. AI team lead on the AgriGuard capstone project.",
+    "description": "Completed the 15-week TechCrush Bootcamp Scholarship (Beginners) programme in Artificial Intelligence with a score of 85.40%. AI team lead on the AgriGuard capstone project.",
     "skills": [
       "Artificial Intelligence",
       "Machine Learning",
@@ -262,24 +383,28 @@
     ],
     "credentialUrl": "https://techcrush.pro/verify-certificates",
     "ctaLabel": "Verify Certificate",
-    "draft": false
+    "draft": false,
+    "image": "images/certificates/techcrush-ai-bootcamp.webp"
   },
   {
     "slug": "ai-academy-africa-bootcamp",
-    "title": "Artificial Intelligence Bootcamp",
+    "title": "Artificial Intelligence Certification",
     "issuer": "[AI] Academy Africa",
-    "date": "2025-09",
-    "dateLabel": "September 2025",
+    "date": "2025-09-28",
+    "dateLabel": "September 28, 2025",
     "logo": "images/logos/ai-logo.jpeg",
-    "description": "3-month intensive Artificial Intelligence bootcamp covering Machine Learning, data analysis and AI applications.",
+    "description": "Covered advanced machine learning, neural network architecture, natural language processing, computer vision, transformer models, large language models, retrieval-augmented generation (RAG), PyTorch and Hugging Face. Endorsed by the Institute of Analytics.",
     "skills": [
       "Machine Learning",
       "Artificial Intelligence",
-      "Python"
+      "LLMs",
+      "RAG",
+      "PyTorch"
     ],
     "credentialUrl": "",
     "ctaLabel": "View Certificate",
-    "draft": false
+    "draft": false,
+    "image": "images/certificates/ai-academy-africa-ai.webp"
   },
   {
     "slug": "freecodecamp-rwd",

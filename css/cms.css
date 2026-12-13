@@ -267,75 +267,29 @@
     border: 1px solid #e2e8f0;
 }
 
-/* Interactive hero network animation (homepage only) */
-.hero-network-canvas {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 0;
-    pointer-events: none;
-}
-/* Hero content and its background shapes must sit above the canvas */
-.hero-section .container { z-index: 1; }
-.hero-section .hero-shape-bottom { z-index: 1; }
-
-/* Splash screen */
-.splash-screen {
-    position: fixed;
-    inset: 0;
-    z-index: 9999;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: linear-gradient(135deg, #0d6efd, #0a4fc2);
-    transition: opacity 0.4s ease, visibility 0.4s ease;
-}
-.splash-screen.splash-hidden {
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
-}
-.splash-content {
-    text-align: center;
-    color: #fff;
-}
-.splash-logo {
-    width: 64px;
-    height: 64px;
-    border-radius: 14px;
-    background: #fff;
-    padding: 8px;
-    animation: splash-pulse 1.4s ease-in-out infinite;
-}
-.splash-spinner {
-    width: 28px;
-    height: 28px;
-    margin: 1.25rem auto 0.75rem;
-    border: 3px solid rgba(255, 255, 255, 0.3);
-    border-top-color: #fff;
-    border-radius: 50%;
-    animation: splash-spin 0.8s linear infinite;
-}
-.splash-tagline {
-    font-weight: 600;
-    letter-spacing: 0.03em;
-    opacity: 0.9;
-    margin: 0;
-}
-@keyframes splash-pulse {
-    0%, 100% { transform: scale(1); }
-    50% { transform: scale(1.08); }
-}
-@keyframes splash-spin {
-    to { transform: rotate(360deg); }
-}
-/* Respect reduced-motion: no pulsing/spinning, just a plain static mark */
-@media (prefers-reduced-motion: reduce) {
-    .splash-logo, .splash-spinner { animation: none; }
-}
-
-
 /* Certificate cards: keep logos and certificate pictures a sensible size */
 .cert-logo { max-height: 72px; max-width: 100%; width: auto; object-fit: contain; }
 .cert-thumb { max-height: 150px; max-width: 100%; width: auto; object-fit: contain; border: 1px solid rgba(0,0,0,.1); border-radius: 6px; }
+
+/* ---- Navbar and mobile polish ---- */
+.navbar-dark .navbar-nav .nav-link { color: rgba(255, 255, 255, 0.88); }
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link:focus,
+.navbar-dark .navbar-nav .nav-link.active { color: #fff; }
+.navbar .dropdown-menu { max-height: 70vh; overflow-y: auto; }
+@media (max-width: 991.98px) {
+    .navbar-collapse { padding: 0.5rem 0 1rem; }
+    .navbar-nav .search-nav-item { margin-top: 0.5rem; }
+}
+@media (max-width: 767.98px) {
+    /* The floating share tab and chat bubble covered the hero content on phones */
+    .social-sidebar { display: none; }
+    .hero-section { padding-bottom: 6rem; }
+    .hero-content { text-align: left; }
+    .hero-buttons .btn { width: 100%; margin-right: 0 !important; }
+}
+/* Splash is skipped on repeat visits in the same session */
+html.no-splash .splash-screen { display: none; }
+
+.navbar .navbar-nav .nav-link { white-space: nowrap; }
+@media (min-width: 992px) and (max-width: 1199.98px) { .navbar .navbar-nav .nav-link { padding-left: .6rem !important; padding-right: .6rem !important; } }

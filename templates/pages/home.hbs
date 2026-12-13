@@ -8,7 +8,7 @@
                             <span class="availability-dot"></span>{{site.availability.label}}
                         </span>
                         {{/if}}
-                        <div class="career-switcher mb-3" id="careerSwitcher">
+                        <div class="career-switcher mb-3 d-none" id="careerSwitcher">
                             <label for="careerSelect" class="career-switcher-label">View this portfolio as</label>
                             <select id="careerSelect" class="form-select form-select-sm career-switcher-select">
                                 <option value="">Default view</option>
@@ -21,18 +21,19 @@
                             </select>
                         </div>
                         <noscript><style>.career-switcher{display:none}</style></noscript>
-                        <h1 class="display-4 fw-bold mb-3 text-white">Hi, I'm <span class="text-danger">{{site.name}}</span></h1>
+                        <h1 class="display-4 fw-bold mb-3 text-white">Hi, I'm <span class="text-warning">Peter Eluwade</span></h1>
                         <h2 class="h3 text-light mb-4 fw-light" data-career="headline">{{site.tagline}}</h2>
-                        <p class="lead mb-4 text-light"><span data-career="subline">{{site.shortBio}}</span> <strong class="text-warning">You can also call me {{site.alternateName}}</strong></p>
+                        <p class="lead mb-2 text-light"><span data-career="subline">{{site.shortBio}}</span></p>
+                        <p class="mb-4 text-light small opacity-75">Also known online as {{site.alternateName}}</p>
                         <div class="hero-buttons">
                             <a href="{{url '/contact.html'}}" class="btn btn-danger btn-lg me-2 mb-2" data-career="cta">
-                                <i class="bi bi-envelope-fill me-2"></i><span data-career="cta-label">Hire Me!</span>
+                                <i class="bi bi-envelope-fill me-2"></i><span data-career="cta-label">Work With Me</span>
                             </a>
                             <a href="{{url '/projects/'}}" class="btn btn-outline-light btn-lg me-2 mb-2">
                                 <i class="bi bi-collection me-2"></i>View Projects
                             </a>
                             <a href="{{url '/resume/'}}" class="btn btn-outline-light btn-lg mb-2" data-career="resume" data-track="hero-resume">
-                                <i class="bi bi-file-earmark-person me-2"></i>Resume
+                                <i class="bi bi-file-earmark-person me-2"></i>View Resume
                             </a>
                         </div>
                         <div class="social-icons mt-4 d-flex gap-3">
@@ -143,7 +144,7 @@
         <section id="cta" class="py-5 bg-primary text-white text-center">
             <div class="container">
                 <h2 class="fw-bold mb-3">Let's build something together</h2>
-                <p class="lead mb-4">Have a project in mind? I'm currently open to backend, AI, and SaaS engineering work.</p>
+                <p class="lead mb-4">Have a project in mind? I'm open to freelance projects and collaborations in backend, AI and web development.</p>
                 <a href="{{url '/contact.html'}}" class="btn btn-light btn-lg text-primary fw-bold"><i class="bi bi-envelope-fill me-2"></i>Get in Touch</a>
             </div>
         </section>

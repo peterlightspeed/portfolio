@@ -13,8 +13,8 @@
     const percentEl = document.getElementById('splashPercent');
     const captionEl = document.getElementById('splashCaption');
 
-    const MIN_DISPLAY_MS = 900;
-    const MAX_DISPLAY_MS = 3000;
+    const MIN_DISPLAY_MS = 600;
+    const MAX_DISPLAY_MS = 1800;
     const RING_CIRCUMFERENCE = 339.292; // 2 * PI * r(54), matches the SVG
     const CAPTIONS = [
         { at: 0, text: 'Gathering resources...' },
@@ -22,6 +22,12 @@
         { at: 60, text: 'Almost there...' },
         { at: 90, text: 'Ready!' },
     ];
+
+    try { sessionStorage.setItem('pls_splash_seen', '1'); } catch (e) { /* storage blocked: splash simply shows again next time */ }
+    if (document.documentElement.classList.contains('no-splash')) {
+        if (splash.parentNode) splash.parentNode.removeChild(splash);
+        return;
+    }
 
     const shownAt = Date.now();
     let hidden = false;
