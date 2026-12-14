@@ -22,7 +22,10 @@
   function write(v) { try { v ? localStorage.setItem(KEY, v) : localStorage.removeItem(KEY); } catch (e) {} }
 
   var params = new URLSearchParams(location.search);
-  var initial = params.get('mode') ? 'role:' + params.get('mode') : params.get('as') ? 'aud:' + params.get('as') : read();
+  // Only an explicit link (?mode=... or ?as=...) changes the page. A mode saved from an old
+  // visit is cleared, so nobody is stuck on a changed hero, hidden projects or reordered lists.
+  var initial = params.get('mode') ? 'role:' + params.get('mode') : params.get('as') ? 'aud:' + params.get('as') : '';
+  if (!initial) write('');
 
   function resolve(value) {
     if (!value) return null;
